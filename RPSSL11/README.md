@@ -1,0 +1,1 @@
+Dette program lader en spiller (p1) spille RPSSL mod computeren (p2), holder styr på scoren og afgør vinderen af hver runde ud fra forskellen mellem p1’s og p2’s valg.
